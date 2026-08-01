@@ -1,3 +1,7 @@
+<p align="right">
+  中文 | <a href="./README.en.md">English</a>
+</p>
+
 # 新加坡租房智能助手
 
 这是 Homie AI 工程实习测试项目，目标是构建一个可解释的、多轮对话式新加坡租房助手。
